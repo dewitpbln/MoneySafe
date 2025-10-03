@@ -22,3 +22,4 @@ export const storage = getStorage(app);
 export function getFirebaseAuth() {
   return auth;
 }
+// test
